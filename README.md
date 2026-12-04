@@ -29,4 +29,4 @@ For each journey the data collected includes: Data and time, Transport, time per
 
 While the data colletion is still in progress, the plan is use Processing to create a creative visual representation of my observations.
 
-The aim is to explore patterns between transport types, crowdig, time periods, unexpeted events, and personal feelings.
+The aim is to explore patterns between transport types, crowdig, time periods, unexpeted events, and personal feelings . 
