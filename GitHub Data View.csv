@@ -80,3 +80,24 @@ Data №,Date,Day,Time,Transport,Time Period,Crowding Level,Feeling,Un Event,Not
 77,20/11/2026,Friday,8:44 AM,NORTHERN,Morning,4(Crowded),Neutral,No,Short Underground connection
 78,20/11/2026,Friday,8:52 AM,HAMMERSMITH,Morning,3(Busy),Neutral,No,Short ride
 79,20/11/2026,Friday,10:10 AM,BUS,Morning,2(Quiet),Neutral,No,Trip between buildings
+80,30/11/2026,Monday,8:29 AM,DLR,Morning,5(Packed),Neutral,No,Packed during morning trip.
+81,30/11/2026,Monday,8:48 AM,NORTHERN,Morning,5(Packed),Neutral,No,Packed Underground ride.
+82,30/11/2026,Monday,3:58 PM,NORTHERN,Afternoon,3(Busy),Happy,No,Return trip.
+83,30/11/2026,Monday,4:04 PM,DLR,Afternoon,4(Crowded),Happy,No,Busy return.
+84,30/11/2026,Monday,4:26 PM,DLR,Afternoon,3(Busy),Neutral,No,Normal return.
+85,01/12/2026,Tuesday,8:45 AM,DLR,Morning,4(Crowded),Neutral,No,University journey.
+86,01/12/2026,Tuesday,8:52 AM,DLR,Morning,4(Crowded),Neutral,No,Crowded morning train.
+87,01/12/2026,Tuesday,9:05 AM,NORTHERN,Morning,4(Crowded),Uncomfortable,No,Crowded; uncomfortable.
+88,01/12/2026,Tuesday,4:23 PM,BUS,Afternoon,3(Busy),Stressed,No,Bus towards work.
+89,01/12/2026,Tuesday,10:25 PM,ELIZABETH,Night,3(Busy),Tired,No,Returning after work.
+90,01/12/2026,Tuesday,11:00 PM,DLR,Night,2(Quiet),Tired,No,Quiet late return.
+91,02/12/2026,Wednesday,4:11 PM,DLR,Afternoon,3(Busy),Neutral,No,Work journey.
+92,02/12/2026,Wednesday,4:27 PM,ELIZABETH,Afternoon,4(Crowded),Neutral,No,Busy journey.
+93,02/12/2026,Wednesday,9:45 PM,ELIZABETH,Evening,4(Crowded),Tired,No,Returning after work.
+94,02/12/2026,Wednesday,10:15 PM,DLR,Night,2(Quiet),Tired,No,Quiet late return.
+95,03/12/2026,Thursday,6:29 PM,DLR,Evening,2(Quiet),Comfortable,No,On the way to a party.
+96,03/12/2026,Thursday,6:43 PM,CENTRAL,Evening,2(Quiet),Comfortable,No,Comfortable journey.
+97,04/12/2026,Friday,12:36 AM,CENTRAL,Night,4(Crowded),Happy,No,Returning after party.
+98,04/12/2026,Friday,12:51 AM,DLR,Night,2(Quiet),Happy,No,Happy on return.
+99,04/12/2026,Friday,8:40 AM,DLR,Morning,2(Quiet),Unwell,No,Unwell during morning journey.
+100,04/12/2026,Friday,8:49 AM,ELIZABETH,Morning,4(Crowded),Unwell,No,Unwell during university trip.
